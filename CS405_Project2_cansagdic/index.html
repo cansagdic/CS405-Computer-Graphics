@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CS405 Project 2 - Can Sagdic</title>
+    <style>
+        body { margin: 0; overflow: hidden; background: #333; font-family: sans-serif; }
+        canvas { display: block; width: 100vw; height: 100vh; }
+        #ui-container {
+            position: absolute; top: 10px; left: 10px;
+            background: rgba(255, 255, 255, 0.8); padding: 10px;
+            border-radius: 4px; pointer-events: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui-container">
+        <label for="shader-select">NPR Technique:</label>
+        <select id="shader-select">
+            <option value="standard">Standard</option>
+            <option value="toon">Toon Shading</option>
+            <option value="oil">Oil Painting</option>
+        </select>
+    </div>
+    
+    <canvas id="gl-canvas"></canvas>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gl-matrix/2.8.1/gl-matrix-min.js"></script>
+    <script src="obj-loader.js"></script>
+    <script src="webgl-utils.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
